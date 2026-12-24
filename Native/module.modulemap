@@ -1,0 +1,5 @@
+module CWhisper [system] {
+    header "WhisperBridge.h"
+    link "whisper"
+    export *
+}
